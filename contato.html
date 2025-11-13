@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EntreLinhas</title>
+
+    <script type="text/javascript">
+        function enviarFormulario() {
+            var nome = document.getElementById("nome").value;
+            var email = document.getElementById("email").value;
+            var assunto = document.getElementById("assunto").value;
+            var mensagem = document.getElementById("mensagem").value;
+
+            if (nome === "" || email === "" || assunto === "" || mensagem === "") 
+            alert("Por favor, preencha todos os campos antes de enviar.");
+             
+            else {
+                alert("Obrigado(a), " + nome + "! Sua mensagem foi enviada com sucesso!");
+                //limpar campos ao enviar
+                document.getElementById("nome").value = "";
+                document.getElementById("email").value = "";
+                document.getElementById("assunto").value = "";
+                document.getElementById("mensagem").value = "";
+            }
+        }
+    </script>
+
+</head>
+<body bgcolor="#CCCCCC">
+
+    <font size="6">
+        <b><p align="center">FALE CONOSCO</p></b>
+    </font>
+
+    <p align="center">
+        <font size="4">
+            Estamos sempre prontos para ouvir você! Preencha o formulário abaixo e entraremos em contato o mais breve possível.
+        </font>
+    </p>
+    <br>
+   
+        <form name="contato" align="center">
+            
+            <font size="4"><p>
+                <label><b>Nome:</b></label>
+                <input type="text" id="nome" size="40" placeholder="Digite seu nome">
+            </p>
+            <p>
+                <label><b>Email:</b></label>
+                <input type="email" id="email" size="40" placeholder="Digite seu e-mail">
+            </p>
+            <p>
+                <label><b>Assunto:</b></label>
+                <input type="text" id="assunto" size="38" placeholder="Assunto da mensagem">
+            </p>
+            <p>
+                <label><b>Mensagem:</b></label><br>
+                <textarea id="mensagem" cols="46" rows="6" placeholder="Escreva sua mensagem aqui..."></textarea>
+            </p>
+            <p>
+                <input type="button" value="Enviar" onclick="enviarFormulario()">
+                <input type="reset" value="Limpar">
+            </p></font>
+        </form>
+   
+    <br><br>
+    <hr>
+    <table align="center" cellpadding="8">
+        <tr align="center">
+            <td>
+                <b>📍 Endereço:</b><br>
+                Rua das Letras, 123 – São Paulo/SP
+            </td>
+            <td>
+                <b>📞 Telefone:</b><br>
+                (17) 12345-6789
+            </td>
+            <td>
+                <b>✉️ E-mail:</b><br>
+                contato@entrelinhas.com.br
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>
